@@ -1,0 +1,28 @@
+# Maven / Java
+target/
+*.class
+*.log
+*.war
+*.jar
+*.iml
+
+# IntelliJ
+.idea/
+*.iws
+*.iml
+out/
+
+# VS Code
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Maven Wrapper
+.mvn/
+.gitattributes
+
+# outputs (if you don't want to upload outputs large files)
+# Uncomment to ignore outputs folder
+# outputs/

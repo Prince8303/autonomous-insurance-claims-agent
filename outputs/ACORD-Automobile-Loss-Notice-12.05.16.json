@@ -1,0 +1,36 @@
+{
+  "extractedFields" : {
+    "policyNumber" : "OTHER",
+    "policyholderName" : "FAX",
+    "dateOfLoss" : null,
+    "timeOfLoss" : null,
+    "incidentLocation" : "IF NOT AT SPECIFIC STREET ADDRESS",
+    "description" : "(ACORD 101, Additional Remarks Schedule, may be attached if more space is required)\n\nLOSS\n\n(Check if same as \n\n\n\n\n\n\n\n\n\nDRIVER'S NAME AND ADDRESS\n\n(Check if same as \n\n\n\n\n\n\n\n\n\n\n\n\n\nY / N\n\nY / N\n\nY / N\n\n3. DID THE CHILD PASSENGER RESTRAINT SYSTEM (CHILD SEAT) SUSTAIN A LOSS AT THE TIME OF THE ACCIDENT?\n\n2. WAS THE CHILD PASSENGER RESTRAINT SYSTEM (CHILD SEAT) IN USE BY A CHILD DURING THE TIME OF THE A...",
+    "estimatedDamage" : null,
+    "claimType" : "injury",
+    "vin" : null,
+    "plateNumber" : "NUMBERDATE O",
+    "driverName" : null,
+    "ownerName" : null,
+    "contactPhone" : null,
+    "contactEmail" : null
+  },
+  "templateFields" : [ "Policy Number", "Policyholder Name", "Date of Loss", "Incident Location", "Description", "Driver Name", "Owner Name", "Plate Number", "Estimated Damage", "Contact Phone" ],
+  "missingFields" : [ "dateOfLoss", "estimatedDamage" ],
+  "missingFieldDetails" : {
+    "dateOfLoss" : "Field present in template, but no filled value detected.",
+    "estimatedDamage" : "Field present in template, but no filled value detected."
+  },
+  "inconsistencies" : [ ],
+  "recommendedRoute" : "Manual Review",
+  "reasoning" : "Missing fields: dateOfLoss, estimatedDamage",
+  "syntheticExample" : {
+    "claimType" : "property",
+    "dateOfLoss" : "2025-12-09",
+    "estimatedDamage" : "18000",
+    "policyNumber" : "PN-982341",
+    "description" : "Rear-end collision, minor bumper damage.",
+    "policyholderName" : "John Doe",
+    "incidentLocation" : "123 Main St, Sample City"
+  }
+}
